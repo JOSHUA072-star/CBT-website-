@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Advanced CBT System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>CBT Exam System</h1>
+
+    <div id="timer">Time: 60s</div>
+
+    <h2>Add Question</h2>
+    <input id="question" placeholder="Enter question"><br>
+    <input id="opt1" placeholder="Option 1"><br>
+    <input id="opt2" placeholder="Option 2"><br>
+    <input id="opt3" placeholder="Option 3"><br>
+    <input id="opt4" placeholder="Option 4"><br>
+
+    <select id="correct">
+        <option value="0">Correct: Option 1</option>
+        <option value="1">Correct: Option 2</option>
+        <option value="2">Correct: Option 3</option>
+        <option value="3">Correct: Option 4</option>
+    </select>
+
+    <button onclick="addQuestion()">Add Question</button>
+
+    <hr>
+
+    <h2>Exam</h2>
+    <form id="quizForm"></form>
+
+    <button onclick="startExam()">Start Exam</button>
+    <button onclick="submitQuiz()">Submit</button>
+
+    <h3 id="result"></h3>
+    <div id="review"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+</body>
+
+</html>
